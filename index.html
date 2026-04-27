@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página do João Kaap</title>
+    <!--Inserir-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="cabecalho">
+        <h1>Sistema web do João</h1>
+        <p>Exemplo com texto, cards, tabela e formularos criados em HTML.</p>
+    </header>
+
+    <main>
+        <section class="secao">
+            <h2>Texto de Apresentação</h2>
+            <p> Este exeplo mostrar como usar HTML e CSS basico para montar uma página com conteúdo organizado. 
+                Aqui temos textos, cards, tabela e formulário.</p>
+
+        </section>
+
+        <section class="secao">
+            <h2>Cards</h2>
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Usuarios: </h3>
+                    <p>Total de Usuarios</p>
+                    <strong>120</strong>
+                </div>
+                <div class="card">
+                    <h3>Produtos: </h3>
+                    <p>Total de Produtos</p>
+                    <strong>3000</strong>
+                </div>
+                <div class="card">
+                    <h3>Vendas: </h3>
+                    <p>Total de Vnda Realizadas</p>
+                    <strong>10.000,00</strong>
+                </div>
+            </div>
+        </section>
+
+        <section class="secao">
+            <h2>Tabelas</h2>
+            <table id="tabela-clientes">                
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>E-mail</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Maria</td>
+                    <td>maria@maia.com.br</td>
+                    <td>Ativo</td>
+                </tr>
+                <tr>
+                    <td>João</td>
+                    <td>joao@joao.com.br</td>
+                    <td>Ativo</td>
+                </tr>
+            </tbody>
+            </table>
+        </section>
+
+        <section class="secao">
+            <h2>formulário de Cadastro</h2>
+            <form id="form-cadastro">
+                <div class="campo">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome"
+                    placeholder="Digite o seu nome">
+                </div>
+                <div class="campo">
+                    <label for="nome">E-mail</label>
+                    <input type="email" id="email" name="email"
+                    placeholder="Digite o seu E-mail">
+                </div>
+                <div class="campo">
+                    <label for="status">Status</label>
+                    <select name="status" id="status">
+                        <option value="" disabled>Selecione</option>
+                        <option value="ativo">Ativo</option>
+                        <option value="inativo">Inativo</option>
+                    </select>
+                
+                    <div class="campo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea name="mensagem" id="mensagem"
+                        rows="4" placeholder="Digite sua Mensagem"></textarea>
+                    </div>
+                    <div>
+                        <button type="submit" class="botao">Cadastrar</button>
+                    </div>
+
+            </form>
+        </section>
+        <!--Fm de código-->
+    </main>
+</body>
+</html>
+
+
+
+
+      
+    
